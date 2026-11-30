@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_saving">Guardando…</string>
+    <string name="action_got_it">Entendido</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_create">Crear</string>
+    <string name="action_rename">Renombrar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_not_now">Ahora no</string>
+    <string name="action_record">Grabar</string>
+    <string name="action_done">Listo</string>
+    <string name="action_restart">Reiniciar</string>
+    <string name="action_discard">Descartar</string>
+    <string name="settings_tab_recording">Grabación</string>
+    <string name="settings_tab_system">Sistema</string>
+    <string name="settings_tab_about">Acerca de</string>
+    <string name="setting_language">Idioma</string>
+    <string name="language_system">Idioma del sistema</string>
+    <string name="action_open_settings">Ajustes</string>
+</resources>
