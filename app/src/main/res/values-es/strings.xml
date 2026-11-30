@@ -107,4 +107,18 @@
     <string name="folder_choose_title">¿Dónde se guardan las grabaciones?</string>
     <string name="folder_missing_body">La carpeta %1$s donde se grababa ya no es accesible — puede haber sido eliminada o retirado el permiso. Elígela de nuevo o escoge otra.</string>
     <string name="folder_choose_body">Elige una carpeta para grabar. Las grabaciones se guardan allí como archivos WAV, así que se pueden copiar por USB como cualquier otro archivo.</string>
+    <string name="note_add_title">Agregar una nota</string>
+    <string name="note_title">Nota</string>
+    <string name="note_placeholder">Acordes, letra, cuál era la idea…</string>
+    <string name="error_trim_wav_only">Solo las grabaciones WAV se pueden recortar en el lugar. Guarda una copia.</string>
+    <string name="action_overwrite_take">Reemplazar esta grabación</string>
+    <string name="action_save_normalised">Guardar una versión mejorada %1$s</string>
+    <string name="trim_title">Recortar</string>
+    <string name="trim_start">Inicio</string>
+    <string name="trim_end">Fin</string>
+    <string name="trim_keep">Guardar selección</string>
+    <string name="trim_wav_warning_before">"Se quita %1$s. Reemplazar esta grabación no tiene "</string>
+    <string name="trim_wav_warning_after">"; una copia la deja intacta."</string>
+    <string name="trim_other_body">Se quita %1$s. Esta se convierte y se guarda como archivo nuevo; el original queda intacto.</string>
+    <string name="action_save_trimmed">Guardar versión recortada %1$s</string>
 </resources>
