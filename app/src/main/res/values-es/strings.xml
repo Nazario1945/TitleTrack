@@ -121,4 +121,11 @@
     <string name="trim_wav_warning_after">"; una copia la deja intacta."</string>
     <string name="trim_other_body">Se quita %1$s. Esta se convierte y se guarda como archivo nuevo; el original queda intacto.</string>
     <string name="action_save_trimmed">Guardar versión recortada %1$s</string>
+    <string name="tuner_mic_busy">El micrófono está ocupado con una grabación.</string>
+    <string name="tuner_busy_recording">Desactivado mientras se graba.</string>
+    <string name="tuner_busy_playback">Desactivado mientras se reproduce.</string>
+    <string name="tuner_waiting">Toca una cuerda.</string>
+    <string name="tuner_needle">Aguja</string>
+    <string name="tuner_strobe">Estroboscopio</string>
+    <string name="cell_reference_value">La4 %1$s</string>
 </resources>
