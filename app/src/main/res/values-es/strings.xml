@@ -128,4 +128,26 @@
     <string name="tuner_needle">Aguja</string>
     <string name="tuner_strobe">Estroboscopio</string>
     <string name="cell_reference_value">La4 %1$s</string>
+    <string name="settings_section_microphone">Micrófono</string>
+    <string name="setting_listen_title">Escuchar antes de grabar</string>
+    <string name="setting_listen_detail">Revisa niveles y detecta saturación antes de tocar, no después. Mantiene el micrófono abierto, así que su indicador queda encendido.</string>
+    <string name="settings_section_time_signature">Compás</string>
+    <string name="settings_time_signature_detail">Pulsos por compás, para la cuenta regresiva y el metrónomo.</string>
+    <string name="settings_section_metronome">Metrónomo</string>
+    <string name="setting_click_title">Sonido al grabar</string>
+    <string name="setting_click_detail">Para auriculares. Con un parlante, el micrófono también capta el sonido y queda en la grabación. La cuenta regresiva suena igual, y el pulso en pantalla es siempre silencioso.</string>
+    <string name="settings_section_saving">Guardado</string>
+    <string name="setting_prompt_name_title">Pedir nombre de archivo</string>
+    <string name="setting_prompt_name_detail">Desactivado: las grabaciones se guardan al instante, con nombre por fecha y hora. Se pueden renombrar después.</string>
+    <string name="setting_save_as_flac_title">Guardar grabaciones como FLAC</string>
+    <string name="setting_save_as_flac_detail">Sin pérdida, a la mitad del tamaño. Recortar y Mejorar volumen guardan una copia.</string>
+    <string name="settings_section_folder">Carpeta de grabaciones</string>
+    <string name="settings_section_library">Biblioteca</string>
+    <string name="settings_section_display">Pantalla</string>
+    <string name="setting_keep_screen_on_title">Mantener pantalla encendida</string>
+    <string name="setting_keep_screen_on_detail">Tus manos están en el instrumento. Consume batería.</string>
+    <string name="setting_theme">Tema</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
 </resources>
